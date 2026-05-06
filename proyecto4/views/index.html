@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto 4 - Nodos &lt;a&gt;</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h2 class="titulo-pagina">Proyecto 4 — Crear y modificar nodos &lt;a&gt;</h2>
+
+    <div class="secciones">
+      <!-- Panel izquierdo: botones -->
+      <div class="panel">
+        <h3>Crear nodos</h3>
+        <div class="botones-grupo">
+          <button onclick="crearNodo('Google', 'https://www.google.com', 'Buscador Google')">Crear enlace Google</button>
+          <button onclick="crearNodo('YouTube', 'https://www.youtube.com', 'YouTube Videos')">Crear enlace YouTube</button>
+          <button onclick="crearNodo('Wikipedia', 'https://www.wikipedia.org', 'Wikipedia')">Crear enlace Wikipedia</button>
+          <button onclick="crearNodo('GitHub', 'https://www.github.com', 'GitHub Repos')">Crear enlace GitHub</button>
+          <button onclick="crearNodo('OpenAI', 'https://www.openai.com', 'OpenAI')">Crear enlace OpenAI</button>
+        </div>
+
+        <h3 style="margin-top:20px">Modificar atributos</h3>
+        <div class="botones-grupo">
+          <button class="btn-mod" onclick="modificarHref(0, 'https://www.bing.com')">Cambiar Google → Bing</button>
+          <button class="btn-mod" onclick="modificarHref(1, 'https://www.twitch.tv')">Cambiar YouTube → Twitch</button>
+          <button class="btn-mod" onclick="modificarTexto(2, 'WikiMedia')">Cambiar texto Wikipedia</button>
+          <button class="btn-mod" onclick="modificarTarget(3)">Toggle target GitHub</button>
+          <button class="btn-mod" onclick="modificarTitulo(4, 'Anthropic IA')">Cambiar title OpenAI</button>
+        </div>
+      </div>
+
+      <!-- Panel derecho: resultado -->
+      <div class="panel">
+        <h3>Nodos creados</h3>
+        <div id="zona-nodos" class="zona-nodos">
+          <p class="placeholder">Usá los botones para crear nodos &lt;a&gt;</p>
+        </div>
+
+        <h3 style="margin-top:20px">Log de cambios</h3>
+        <div id="log" class="log"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

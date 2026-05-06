@@ -1,0 +1,79 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0f0e17;
+  color: #fffffe;
+  min-height: 100vh;
+  padding: 30px 20px;
+}
+
+.container { max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; }
+
+.titulo-pagina { text-align: center; font-size: 1.8rem; color: #ff8906; }
+
+.secciones { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+@media (max-width: 600px) { .secciones { grid-template-columns: 1fr; } }
+
+.panel { background: #1a1a2e; border: 2px solid #2a2a4a; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+
+.panel h3 { color: #ff8906; font-size: 1rem; border-bottom: 1px solid #2a2a4a; padding-bottom: 8px; }
+
+.botones-grupo { display: flex; flex-direction: column; gap: 8px; }
+
+button {
+  background: #0f3460; color: #ff8906; border: 2px solid #ff8906;
+  padding: 9px 14px; border-radius: 7px; cursor: pointer;
+  font-size: 0.85rem; font-weight: 600; text-align: left; transition: all 0.2s;
+}
+button:hover { background: #ff8906; color: #0f0e17; }
+
+.btn-mod { border-color: #e53170; color: #e53170; }
+.btn-mod:hover { background: #e53170; color: #0f0e17; }
+
+.zona-nodos {
+  background: #0f0e17;
+  border: 2px dashed #2a2a4a;
+  border-radius: 10px;
+  padding: 16px;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.placeholder { color: #444; font-style: italic; font-size: 0.9rem; }
+
+.nodo-link {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: #16213e;
+  border: 1px solid #2a2a4a;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.nodo-link a {
+  color: #ff8906;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+}
+.nodo-link a:hover { text-decoration: underline; }
+
+.nodo-attrs { font-size: 0.75rem; color: #888; font-family: 'Courier New', monospace; }
+
+.log {
+  background: #0f0e17;
+  border: 1px solid #2a2a4a;
+  border-radius: 8px;
+  padding: 12px;
+  min-height: 120px;
+  max-height: 180px;
+  overflow-y: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+  color: #3fb950;
+}

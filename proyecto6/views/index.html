@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto 6 - Formulario de Registro</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h2 class="titulo-pagina">Proyecto 6 — Formulario de Registro</h2>
+
+    <div class="layout">
+      <!-- Formulario -->
+      <div class="form-panel">
+        <h3>Ingresá tus datos</h3>
+
+        <div class="campo">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" placeholder="Ej: Juan García">
+        </div>
+
+        <div class="campo">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Ej: juan@mail.com">
+        </div>
+
+        <div class="campo">
+          <label for="edad">Edad</label>
+          <input type="number" id="edad" min="1" max="120" placeholder="Ej: 25">
+        </div>
+
+        <div class="campo">
+          <label>Género</label>
+          <div class="radio-grupo">
+            <label><input type="radio" name="genero" value="Masculino"> Masculino</label>
+            <label><input type="radio" name="genero" value="Femenino"> Femenino</label>
+            <label><input type="radio" name="genero" value="Prefiero no decir"> Prefiero no decir</label>
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="provincia">Provincia</label>
+          <select id="provincia">
+            <option value="">-- Seleccioná --</option>
+            <option>Buenos Aires</option>
+            <option>Córdoba</option>
+            <option>Santa Fe</option>
+            <option>Mendoza</option>
+            <option>Tucumán</option>
+            <option>Otra</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label>Intereses</label>
+          <div class="checkbox-grupo">
+            <label><input type="checkbox" value="Tecnología"> Tecnología</label>
+            <label><input type="checkbox" value="Deportes"> Deportes</label>
+            <label><input type="checkbox" value="Arte"> Arte</label>
+            <label><input type="checkbox" value="Música"> Música</label>
+            <label><input type="checkbox" value="Viajes"> Viajes</label>
+          </div>
+        </div>
+
+        <button onclick="registrar()">✅ Registrar</button>
+        <button class="btn-limpiar" onclick="limpiarFormulario()">🗑️ Limpiar</button>
+      </div>
+
+      <!-- Resultado -->
+      <div class="resultado-panel" id="resultado-panel" style="display:none;">
+        <h3>✅ Registro completado</h3>
+        <div id="resultado-contenido"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

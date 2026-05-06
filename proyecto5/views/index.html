@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto 5 - innerHTML</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h2 class="titulo-pagina">Proyecto 5 — Agregar objetos con innerHTML</h2>
+    <p class="subtitulo">Cada botón agrega un elemento HTML distinto usando innerHTML</p>
+
+    <div class="panel-botones">
+      <button onclick="agregarTarjeta()">🃏 Agregar Tarjeta</button>
+      <button onclick="agregarAlerta()">⚠️ Agregar Alerta</button>
+      <button onclick="agregarTabla()">📊 Agregar Tabla</button>
+      <button onclick="agregarGaleria()">🖼️ Agregar Galería</button>
+      <button onclick="agregarFormulario()">📝 Agregar Formulario</button>
+      <button onclick="agregarVideo()">🎬 Agregar Video Embed</button>
+      <button class="btn-limpiar" onclick="limpiar()">🗑️ Limpiar todo</button>
+    </div>
+
+    <div id="zona-contenido" class="zona-contenido"></div>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

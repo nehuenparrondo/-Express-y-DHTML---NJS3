@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto 3 - Contar Hijos</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h2 class="titulo-pagina">Proyecto 3 — Contar nodos hijos</h2>
+    <p class="subtitulo">Pulsá un componente para ver cuántos hijos tiene</p>
+
+    <div class="panel-botones">
+      <button onclick="agregarHijo()">➕ Agregar hijo a la lista</button>
+      <button onclick="quitarHijo()">➖ Quitar último hijo</button>
+    </div>
+
+    <!-- Componentes que se pueden pulsar para ver sus hijos -->
+    <div class="componentes">
+
+      <div id="comp-lista" class="componente" onclick="contarHijos(this)">
+        <h3>Lista de items</h3>
+        <ul id="mi-lista">
+          <li>Item 1</li>
+          <li>Item 2</li>
+          <li>Item 3</li>
+        </ul>
+        <p>Pulsá para contar hijos</p>
+      </div>
+
+      <div id="comp-nav" class="componente" onclick="contarHijos(this)">
+        <h3>Menú de navegación</h3>
+        <nav id="mi-nav">
+          <a href="#">Inicio</a>
+          <a href="#">Sobre mí</a>
+          <a href="#">Proyectos</a>
+          <a href="#">Contacto</a>
+          <a href="#">Blog</a>
+        </nav>
+        <p>Pulsá para contar hijos</p>
+      </div>
+
+      <div id="comp-form" class="componente" onclick="contarHijos(this)">
+        <h3>Formulario</h3>
+        <form id="mi-form" onclick="event.stopPropagation()">
+          <input type="text" placeholder="Nombre">
+          <input type="email" placeholder="Email">
+          <select><option>Opción 1</option><option>Opción 2</option></select>
+          <textarea placeholder="Mensaje"></textarea>
+        </form>
+        <p>Pulsá para contar hijos</p>
+      </div>
+
+      <div id="comp-tabla" class="componente" onclick="contarHijos(this)">
+        <h3>Tabla</h3>
+        <table id="mi-tabla">
+          <thead><tr><th>Col A</th><th>Col B</th></tr></thead>
+          <tbody>
+            <tr><td>Dato 1</td><td>Dato 2</td></tr>
+            <tr><td>Dato 3</td><td>Dato 4</td></tr>
+            <tr><td>Dato 5</td><td>Dato 6</td></tr>
+          </tbody>
+        </table>
+        <p>Pulsá para contar hijos</p>
+      </div>
+
+      <div id="comp-galeria" class="componente" onclick="contarHijos(this)">
+        <h3>Galería de imágenes</h3>
+        <div id="mi-galeria">
+          <img src="https://picsum.photos/seed/a/60/60" alt="img1">
+          <img src="https://picsum.photos/seed/b/60/60" alt="img2">
+          <img src="https://picsum.photos/seed/c/60/60" alt="img3">
+          <img src="https://picsum.photos/seed/d/60/60" alt="img4">
+        </div>
+        <p>Pulsá para contar hijos</p>
+      </div>
+
+    </div>
+
+    <div id="resultado" class="resultado oculto"></div>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
